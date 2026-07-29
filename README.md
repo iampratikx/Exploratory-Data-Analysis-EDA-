@@ -90,6 +90,18 @@ Clone the repository:
 ```bash
 git clone https://github.com/iampratikx/Complete-ML-Model-And-Exploratory-Data-Analysis-EDA-.git
 ```
+## Requirements
+
+All the required Python libraries for this project are listed in the `requirements.txt` file.
+
+Install the dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
+
+This will install all the necessary packages required to run the machine learning models and Jupyter notebooks successfully.
+
 
 Navigate to the project:`
 
